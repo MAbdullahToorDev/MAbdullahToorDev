@@ -1,40 +1,139 @@
 <h1 align="center">Hi 👋, I'm Muhammad Abdullah</h1>
-<h3 align="center">A Software engineer and Python developer with expertise in AI and data science.</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=m-abdullah-hub&label=Profile%20views&color=0e75b6&style=flat" alt="m-abdullah-hub" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=m-abdullah-hub" alt="m-abdullah-hub" /></a> </p>
-
-- 🔭 I’m currently Studying in [University of Haripur](https://www.uoh.edu.pk/#gsc.tab=0)
-
-- 🌱 I’m currently learning **Advance Python ( AI and Data science )
-
-- 👯 I’m looking to internships on AI and Data science
-
-- 👨‍💻 All of my projects are available at [https://github.com/M-Abdullah-Hub?tab=projects](https://github.com/M-Abdullah-Hub?tab=projects)
-
-- 📝 I regularly write articles on [-----------------------------------------------](-----------------------------------------------)
-
-- 💬 Ask me about **I am a 6th semester Software Engineering student at the University of Haripur, currently undergoing advanced Python training in AI & Data Science at PAF IAST. Passionate about leveraging technology to solve complex problems and drive innovation.**
-
-- 📫 How to reach me **abdullahukhel@gmail.com**
-
-- 📄 Know about my experiences [www.linkedin.com/in/ muhammad-abdullah-ba286b294]
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/ muhammad-abdullah-ba286b294" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/ muhammad-abdullah-ba286b294" height="30" width="40" /></a>
-<a href="https://kaggle.com/https://www.kaggle.com/engmuhammadabdullah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/engmuhammadabdullah" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/people/muhammad-abdullah-khan/pfbid031jud6vnghqral3nwgzevdmc1cjsvjkgxnzdrrbfvrgfzrk14qpbsmn87jcjunmqpl/?mibextid=zbwkwl" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/people/muhammad-abdullah-khan/pfbid031jud6vnghqral3nwgzevdmc1cjsvjkgxnzdrrbfvrgfzrk14qpbsmn87jcjunmqpl/?mibextid=zbwkwl" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/its_me_muhammad_abdullah?igsh=mtzsexg2bmjxexh4yg==" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/its_me_muhammad_abdullah?igsh=mtzsexg2bmjxexh4yg==" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/muhammad abdullah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="muhammad abdullah" height="30" width="40" /></a>
+<h3 align="center">DevOps & Cloud Engineer · Linux · AWS · Docker · Kubernetes · Terraform · CI/CD</h3>
+ 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0FA3B1&center=true&vCenter=true&width=620&lines=I+automate+servers+and+cloud+infrastructure;Building+91+DevOps+projects+in+public;From+commit+to+production+with+CI%2FCD+%2B+GitOps" alt="Typing intro" />
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=m-abdullah-hub&show_icons=true&locale=en&layout=compact" alt="m-abdullah-hub" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=m-abdullah-hub&show_icons=true&locale=en" alt="m-abdullah-hub" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=m-abdullah-hub&" alt="m-abdullah-hub" /></p>
-
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-abdullah-ba286b294"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:abdullahukhel@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.kaggle.com/engmuhammadabdullah"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+  <img src="https://komarev.com/ghpvc/?username=m-abdullah-hub&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+</p>
+ 
+---
+ 
+## 🧑‍💻 About me
+ 
+- 🎓 **Software Engineering graduate**, University of Haripur, Pakistan
+- ☁️ Completed **Cloud Native DevOps training**: Linux, Docker, Kubernetes, GitHub, Bash, AWS EC2
+- 🚀 Now building **91 hands-on DevOps projects in 8 weeks** (Dec 2026 to Feb 2027), all documented here and on LinkedIn
+- 🎯 Preparing for **AWS Certified Solutions Architect – Associate (SAA-C03)**
+- 🤝 Open to **freelance DevOps work** and **junior Cloud/DevOps roles**
+- 🧠 Background: Python, AI & Data Science training at PAF IAST
+ 
+---
+ 
+## 🛠️ What I can do for you
+ 
+| Service | What you get |
+|---|---|
+| 🐧 **Linux server setup & hardening** | Secure SSH, firewall, users and sudo, automatic updates, backups, health monitoring |
+| 🐳 **Dockerize your app** | Small, secure images, Docker Compose, Nginx reverse proxy with HTTPS |
+| 🔁 **CI/CD pipelines** | GitHub Actions / GitLab CI / Jenkins: build, test, scan, deploy |
+| ☁️ **AWS infrastructure with Terraform** | VPC, EC2, ECS, S3, IAM, CloudWatch, built as code and easy to rebuild |
+| ☸️ **Kubernetes deployments** | Helm charts, Gateway API, autoscaling, GitOps with Argo CD |
+| 🩺 **Troubleshooting** | Slow servers, broken DNS/TLS, failed services, container and pod crashes |
+ 
+---
+ 
+## 🧰 Tech stack
+ 
+**Cloud & IaC**
+ 
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=flat-square&logo=amazonwebservices&logoColor=white)
+ 
+**Containers & orchestration**
+ 
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+ 
+**CI/CD & DevSecOps**
+ 
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+ 
+**Linux, networking & scripting**
+ 
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+ 
+**Monitoring**
+ 
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazoncloudwatch&logoColor=white)
+ 
+<details>
+<summary><b>Also worked with (software & data background)</b></summary>
+<br>
+ 
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+ 
+</details>
+ 
+---
+ 
+## 🚧 Currently building: 91 DevOps projects in 8 weeks
+ 
+| Week | Focus | Projects | Status |
+|---|---|---|---|
+| 1 | 🐧 Linux administration, Bash & security | 10 + 2 capstones | 🔄 In progress |
+| 2 | 🌐 Networking & troubleshooting | 10 + 2 capstones | ⏳ Next |
+| 3 | 🐳 Docker & container networking | 10 + 2 capstones | ⏳ |
+| 4 | ☸️ Kubernetes & Gateway API | 10 + 2 capstones | ⏳ |
+| 5 | 🔁 CI/CD, DevSecOps & GitOps | 10 + 2 capstones | ⏳ |
+| 6 | ☁️ AWS + Terraform, ECS, backup & DR | 10 + 2 capstones | ⏳ |
+| 7 | 🔐 AWS networking, security & data | 10 + 2 capstones | ⏳ |
+| 8 | 🏗️ Production capstones (EKS, GitOps, IaC) | 7 capstones | ⏳ |
+ 
+Every project has: the problem, what I built, how to run it, proof (output/screenshots), what broke and how I fixed it.
+ 
+### 📌 Featured capstones
+ 
+| Project | What it solves |
+|---|---|
+| 🩺 [Linux Server Health Monitor](https://github.com/M-Abdullah-Hub/c01-linux-health-monitor) | Finds high CPU, RAM, disk and inode use, failed services and errors on 3 servers, with timestamped reports |
+| 🔐 [Linux SSH Hardening System](https://github.com/M-Abdullah-Hub/c02-linux-ssh-hardening) | Audits and hardens SSH, users, sudo, firewall and file permissions, with safe rollback |
+| 🌐 NetOps Network Diagnostics *(coming 21 Dec)* | Names the failing layer (DNS, network, port, TLS, HTTP) for any "site down" ticket |
+| ☁️ CloudNet AWS VPC Lab *(coming 22 Dec)* | Public/private VPC design with 5 real failure drills debugged using Flow Logs |
+ 
+---
+ 
+## 📊 GitHub stats
+ 
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=m-abdullah-hub&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=m-abdullah-hub&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=m-abdullah-hub&hide_border=true&theme=tokyonight" alt="GitHub streak"/>
+</p>
+ 
+---
+ 
+<p align="center">
+  <b>💬 Need a server secured, an app containerized or a pipeline built? <a href="mailto:abdullahukhel@gmail.com">Email me</a> or message me on <a href="https://www.linkedin.com/in/muhammad-abdullah-ba286b294">LinkedIn</a>.</b>
+</p>
+ 
